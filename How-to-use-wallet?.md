@@ -5,6 +5,6 @@
 ***
 # Second Step 
 ***
-Open folder with wallet
- ![](https://cdn.discordapp.com/attachments/599493851115421716/609689035463589898/unknown.png)
+### Open folder with wallet and open Wallet.exe
+![](https://cdn.discordapp.com/attachments/599493851115421716/609689035463589898/unknown.png)
 ***
