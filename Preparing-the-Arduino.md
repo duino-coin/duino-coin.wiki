@@ -7,7 +7,7 @@ If you haven't already, [download Arduino IDE](https://www.arduino.cc/en/main/so
 ***
 ### Second Step 
 
-Download/copy [Arduino Miner Code](https://github.com/revoxhere/duino-coin/blob/master/Arduino_code/Arduino_code.ino) (or download latest [release](https://github.com/revoxhere/duino-coin/releases) containing Arduino Code). Open it Arduino IDE and connect Arduino to your computer. Select your arduino board, COM port and click `Upload`.
+Download/copy [Arduino Miner Code](https://github.com/revoxhere/duino-coin/blob/master/Arduino_code/Arduino_code.ino) (or download latest [release](https://github.com/revoxhere/duino-coin/releases) containing Arduino Code). Open it using Arduino IDE and connect Arduino to your computer. Select your arduino board, COM port and click `Upload`.
 
 ![](https://i.imgur.com/aotfHaS.png)
 
