@@ -1,7 +1,7 @@
 ## Welcome to the official duino-coin wiki! <br>
 Here you will be able to find step by step guides to start mining Duino-Coins.
 
-**Video tutorial for Alpha 5 (newest version) *with english subtitles***:
+**Video tutorial for Alpha 5/6 *with english subtitles***:
 
 [![Video tutorial](https://i.imgur.com/0cYl5dr.png)](https://www.youtube.com/watch?v=E9ZP68wvxwo "Video tutorial")
 
