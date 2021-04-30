@@ -1,0 +1,23 @@
+**Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
+
+**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. You can learn more about it at the [Kolka system documentation]().
+##
+**Q:** What is the difference between DUCO-S1 and XXHASH?
+
+**A:** We've recently introduced multi-algo to the Duino-Coin chain. Since we like doing new things in the world instead of copying others, we've chosen XXHASH as an interesting algorithm to implement as it relies on the speed of RAM. You can read more about it on the [official website](https://cyan4973.github.io/xxHash/).<br>
+Summing up, **DUCO-S1 = CPU Mining**, **XXHASH = RAM + CPU mining**.<br>
+Which one should you chose? It all depends on your equipment.
+##
+**Q:** What about GPU mining?
+
+**A:** GPU mining is possible (an official miner is in the works) but it's even less profitable than mining with a proverbial threadripper mentioned above. Why?<br>
+Firstly, DUCO-S1 (implementation of SHA1 Duino-Coin uses) is non-vectorizable by it's nature (unlike SHA256 used in Bitcoin), thus mining with GPU will use a significant portion of CPU and the speed won't be as good as you may expect.<br>
+Second thing is the Kolka system which will give the miner an enormously high difficulty to solve.
+##
+**Q:** Is the blockchain publicly available?
+
+**A:** Yes, blocks and transactions can be seen at the [explorer](https://explorer.duinocoin.com), which is all a regular user needs.
+##
+**Q:** I think the idea is flawed. What is the point?
+
+**A:** If it was flawed we certainly wouldn't be going strong for almost 2 years by now and wouldn't have gathered such a big community, spent weeks on programming, received help from so many people, got listed on exchanges, made partnerships with other coins and showed a middle fingers to all the haters who haven't believed in us at the beginning. About the "what's the point" question - same as in mining Bitcoin. It's capitalism - you get paid for the work done.
