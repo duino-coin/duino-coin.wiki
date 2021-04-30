@@ -3,22 +3,36 @@
 **A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 165 H/s - 20 DUCO/day).<br>
 Boards using the Atmega 16u2 (and similar) chips should also have the same hashrate so you should just choose a board that fits your likings.<br>
 The exception to this rule is Arduino DUE, which is ARM based and has it's own difficulty - support for it is still experimental.
+
 ##
+
 **Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
 
 **A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. You can learn more about it at the [Kolka system documentation](https://github.com/revoxhere/duino-coin/wiki/Kolka-system) - not ready yet!.
+
 ##
+
 **Q:** What is the difference between DUCO-S1 and XXHASH?
 
-**A:** We've recently introduced multi-algo to the Duino-Coin chain. Since we like doing new things in the world instead of copying others, we've chosen XXHASH as an interesting algorithm to implement as it relies on the speed of RAM. You can read more about it on the [official website](https://cyan4973.github.io/xxHash/).<br>
+**A:** DUCO-S1 is the original Duino-Coin algorithm based on SHA1 cryptographic function, it relies on the CPU to perform the calculations.<br>
+Recently we've introduced multi-algo to the Duino-Coin chain. Since we like doing new things in the world instead of copying others, we've chosen XXHASH as an interesting algorithm to implement as it relies on the speed of RAM. You can read more about it on the [official website](https://cyan4973.github.io/xxHash/).<br>
 Summing up, **DUCO-S1 = CPU Mining**, **XXHASH = RAM + CPU mining**.<br>
 Which one should you chose? It all depends on your equipment.
+
 ##
+
+**Q:** Why use SHA1?
+
+**A:** It's a non-vectorizable cryptographic function that can be relatively easily implemented on almost every device, which is important for making the mining as accessible as possible.<br>
+With the way Duino-Coin uses this algorithm, there are no concerns of "breaking" the chain by someone as solving the DUCO-S1 job is **always** faster than brute-forcing the SHA1 - the Kolka system makes sure it's always the case.<br>
+
+##
+
 **Q:** What about GPU mining?
 
 **A:** GPU mining is possible (an official miner is in the works) but it's even less profitable than mining with a proverbial threadripper mentioned above. Why?<br>
-Firstly, DUCO-S1 (implementation of SHA1 Duino-Coin uses) is non-vectorizable by it's nature (unlike SHA256 used in Bitcoin), thus mining with GPU will use a significant portion of CPU and the speed won't be as good as you may expect.<br>
-Second thing is the Kolka system which will give the miner an enormously high difficulty to solve.
+Firstly, DUCO-S1 (implementation of SHA1 Duino-Coin uses) is non-vectorizable by it's nature (unlike SHA256 used in Bitcoin), thus mining with GPU will use a significant portion of CPU and the speed won't be as good as you may expect. SHA1 message is also too short to be easily split onto the relatively big PCI bus to perform a lot of work on.<br>
+Second thing is the Kolka system which will give the miner an enormously high difficulty to solve (the share will take a long time to be found).
 ##
 **Q:** Is the blockchain publicly available?
 
