@@ -50,6 +50,6 @@ Does that mean more miners = more earnigs? No, just lower efficiency of them.
 ##
 **Q:** Is DUCO mining profitable?
 
-**A:**Depends on what you're looking for. If you are searching for a project which is fun, want to be a part of the awesome community in which you will learn something and in the meantime earn some crypto - definitely yes.<br>
+**A:** Depends on what you're looking for. If you are searching for a project which is fun, want to be a part of the awesome community in which you will learn something and in the meantime earn some crypto - definitely yes.<br>
 If you're looking for a project where you can make a lot of money: definitely not now.<br>
 DUCO mining is profitable but only with low-powered devices. If you have a powerful device you can mine any other coin out there.
