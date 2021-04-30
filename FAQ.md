@@ -29,7 +29,7 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 ##
 **Q:** Okay, if I can't create a profitable mining farm with CPUs, can I create one with ESP boards or Arduinos?
 
-**A:** Yes and no. Since introduction of Kolka system V4, each miner earns a bit less than the previous one to prevent that. Why? It's the best compromise for having small and big miners on the network. Here's a table for the earnings after being affected by Kolka (may be adjusted a bit in the future):
+**A:** Yes and no (Yesn't!). Since introduction of Kolka system V4, each miner earns a bit less than the previous one to prevent that. Why? It's the best compromise for having small and big miners on the network. Here's a table for the earnings after being affected by Kolka (may be adjusted a bit in the future):
 
 | Worker        | worker earnings (AVR) | worker earnings (PC) |
 | :------------ |:----------------------| :--------------------|
