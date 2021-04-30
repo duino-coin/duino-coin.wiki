@@ -26,3 +26,20 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 **Q:** Why is everything so easily accessible and just pleasant to set-up?
 
 **A:** When I was starting out in the crypto world I was literally disgusted by how all the stuff was unclear, scattered across different webpages and full of errors and problems to just get things working. When I got the idea of creating DUCO, my goal was simple: make everything as easy as possible. Money should be for everyone, not just for a few nerds that happen to know how to solve that compilation error.
+##
+**Q:** Okay, if I can't create a profitable mining farm with CPUs, can I create one with ESP boards or Arduinos?
+
+**A:** Yes and no. Since introduction of Kolka system V4, each miner earns a bit less than the previous one to prevent that. Why? It's the best compromise for having small and big miners on the network. Here's a table for the earnings after being affected by Kolka (may be adjusted a bit in the future):
+
+| Worker        | worker earnings (AVR) | worker earnings (PC) |
+| :------------ |:----------------------| :--------------------|
+| 1             | 100%                  | 100%                 |
+| 2             | 96%                   | 80%                  |
+| 3             | 92%                   | 64%                  |
+| 4             | 88%                   | 51%                  |
+| 5             | 84%                   | 40%                  |
+| 4             | 81%                   | 33%                  |
+| 5             | 75%                   | 26%                  |
+| n             | 96% of n-1 earnings   | 80% of n-1 earnings  |
+
+Does that mean more miners = more earnigs? No, just lower efficiency of them. 
