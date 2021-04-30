@@ -22,6 +22,6 @@ Second thing is the Kolka system which will give the miner an enormously high di
 
 **A:** If it was flawed we certainly wouldn't be going strong for almost 2 years by now and wouldn't have gathered such a big community, spent weeks on programming, received help from so many people, got listed on exchanges, made partnerships with other coins and showed a middle fingers to all the haters who haven't believed in us at the beginning. About the "what's the point" question - same as in mining Bitcoin. It's capitalism - you get paid for the work done.
 ##
-*Q:** Why is everything so easily accessible and just pleasant to set-up?
+**Q:** Why is everything so easily accessible and just pleasant to set-up?
 
 **A:** When I was starting out in the crypto world I was literally disgusted by how all the stuff was unclear, scattered across different webpages and full of errors and problems to just get things working. When I got the ieda of creating DUCO, my goal was simple: make everything as easy as possible. Money should be for everyone, not just for a few nerds that happen to know how to solve that compilation error.
