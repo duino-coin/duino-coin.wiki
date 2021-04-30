@@ -36,15 +36,11 @@ Second thing is the Kolka system which will give the miner an enormously high di
 
 ##
 
-### **Q:** Duino-Coin have a blockchain?
+### **Q:** Does Duino-coin have a blockchain?
 
-**A:** Yes and no (Yesn't!) - Duino-Coin uses hashchain, which is a "variant" of blockchain, where blocks represent pure hashes.
-
-##
-
-### **Q:** Is the Duino-Coin hashchain (blockchain) publicly available?
-
-**A:** Yes, blocks and transactions can be seen at the [explorer](https://explorer.duinocoin.com), which is all a regular user needs.
+**A:** Yes and no (Yesn't!) - Duino-Coin uses hashchain, which is a "variant" of blockchain, where blocks represent pure hashes.<br>
+Each jobs are connected to each other as current hash will be used for creating the new - future - one. These hashes are also used as identifiers for transactions, which can store information similar to a "conventional" blockchain.<br>
+The blocks and transactions are publicly available and can be seen at the [explorer](https://explorer.duinocoin.com).
 
 ##
 
