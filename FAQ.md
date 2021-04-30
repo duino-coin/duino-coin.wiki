@@ -46,7 +46,7 @@ The blocks and transactions are publicly available and can be seen at the [explo
 
 ### **Q:** I think the idea is flawed. What is the point?
 
-### **A:** If it was flawed we certainly wouldn't be going strong for almost 2 years by now and wouldn't have gathered such a big community, spent weeks on programming, received help from so many people, got listed on exchanges, made partnerships with other coins and showed a middle finger to all the haters who didn't believe in us at the beginning.<br>
+**A:** If it was flawed we certainly wouldn't be going strong for almost 2 years by now and wouldn't have gathered such a big community, spent weeks on programming, received help from so many people, got listed on exchanges, made partnerships with other coins and showed a middle finger to all the haters who didn't believe in us at the beginning.<br>
 About the "what's the point" question - same as in mining Bitcoin or any other crypto - it's capitalism - you get paid for the work done.
 
 ##
