@@ -25,4 +25,4 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 ##
 **Q:** Why is everything so easily accessible and just pleasant to set-up?
 
-**A:** When I was starting out in the crypto world I was literally disgusted by how all the stuff was unclear, scattered across different webpages and full of errors and problems to just get things working. When I got the ieda of creating DUCO, my goal was simple: make everything as easy as possible. Money should be for everyone, not just for a few nerds that happen to know how to solve that compilation error.
+**A:** When I was starting out in the crypto world I was literally disgusted by how all the stuff was unclear, scattered across different webpages and full of errors and problems to just get things working. When I got the idea of creating DUCO, my goal was simple: make everything as easy as possible. Money should be for everyone, not just for a few nerds that happen to know how to solve that compilation error.
