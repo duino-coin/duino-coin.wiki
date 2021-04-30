@@ -43,3 +43,13 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 | n             | 96% of n-1 earnings   | 80% of n-1 earnings  |
 
 Does that mean more miners = more earnigs? No, just lower efficiency of them. 
+##
+**Q:** Can I get rich by mining DUCO?
+
+**A:** Probably not, for sure not instantly. If you intend on doing that - get some DUCO and hold it (have you seen Bitcoin?! Who knows what will happen to DUCO). If you don't want to wait - spend some time on mining. You can instantly convert DUCO to other coin (minding the various exchange rates) and do what you want with it.
+##
+**Q:** Is DUCO mining profitable?
+
+**A:**Depends on what you're looking for. If you are searching for a project which is fun, want to be a part of the awesome community in which you will learn something and in the meantime earn some crypto - definitely yes.<br>
+If you're looking for a project where you can make a lot of money: definitely not now.<br>
+DUCO mining is profitable but only with low-powered devices. If you have a powerful device you can mine any other coin out there.
