@@ -1,3 +1,9 @@
+**Q:** Which Arduino board is the best for mining?
+
+**A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 165 H/s - 20 DUCO/day).<br>
+Boards using the Atmega 16u2 (and similar) chips should also have the same hashrate so you should just choose a board that fits your likings.<br>
+The exception to this rule is Arduino DUE, which is ARM based and has it's own difficulty - support for it is still experimental.
+##
 **Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
 
 **A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. You can learn more about it at the [Kolka system documentation]().
