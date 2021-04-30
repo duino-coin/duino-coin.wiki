@@ -6,7 +6,7 @@ The exception to this rule is Arduino DUE, which is ARM based and has it's own d
 ##
 **Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
 
-**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. You can learn more about it at the [Kolka system documentation]().
+**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. You can learn more about it at the [Kolka system documentation](!#) - not ready yet!.
 ##
 **Q:** What is the difference between DUCO-S1 and XXHASH?
 
