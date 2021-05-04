@@ -1,3 +1,8 @@
+### **Q:** Why favor low-powered devices?
+**A:** We all live on the same planet. I didn't like the idea of creating something that's taking hundreds of terawatts of power as a whole when I can create something eco-friendly.
+
+##
+
 ### **Q:** Which Arduino board is the best for mining?
 
 **A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 165 H/s - 20 DUCO/day).<br>
