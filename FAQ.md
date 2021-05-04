@@ -92,3 +92,7 @@ Does that mean more miners = more earnigs? No, just lower efficiency of them.
 **A:** Depends on what you're looking for. If you are searching for a project which is fun, want to be a part of the awesome community in which you will learn something and in the meantime earn some crypto - definitely yes.<br>
 If you're looking for a project where you can make a lot of money: definitely not now.<br>
 DUCO mining is profitable but only with low-powered devices. If you have a powerful device you can mine any other coin out there.
+
+##
+
+More Q&As will be added soon. You can suggest things to add on our [Discord server](https://discord.gg/kvBkccy).
