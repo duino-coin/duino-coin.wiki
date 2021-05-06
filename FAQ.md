@@ -3,6 +3,11 @@
 
 ##
 
+### **Q:** Can DuinoCoin get listed on tip.cc?
+**A:** Tip.cc dont lists centralized cryptos like DuinoCoin.
+
+##
+
 ### **Q:** Which Arduino board is the best for mining?
 
 **A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 165 H/s - 20 DUCO/day).<br>
