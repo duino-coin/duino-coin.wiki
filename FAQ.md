@@ -5,6 +5,7 @@
 
 ### **Q:** Can DuinoCoin get listed on tip.cc?
 **A:** Tip.cc dont lists centralized cryptos like DuinoCoin.
+![](https://cdn.discordapp.com/attachments/824322928010723378/839868171530797087/unknown.png)
 
 ##
 
