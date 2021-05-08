@@ -3,13 +3,6 @@
 
 ##
 
-### **Q:** Can DuinoCoin get listed on tip.cc?
-**A:** Tip.cc dont lists centralized cryptos like DuinoCoin.
-
-![](https://cdn.discordapp.com/attachments/824322928010723378/839868171530797087/unknown.png)
-
-##
-
 ### **Q:** Which Arduino board is the best for mining?
 
 **A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 165 H/s - 20 DUCO/day).<br>
@@ -106,6 +99,13 @@ Does that mean more miners = more earnigs? No, just lower efficiency of them.
 **A:** Depends on what you're looking for. If you are searching for a project which is fun, want to be a part of the awesome community in which you will learn something and in the meantime earn some crypto - definitely yes.<br>
 If you're looking for a project where you can make a lot of money: definitely not now.<br>
 DUCO mining is profitable but only with low-powered devices. If you have a powerful device you can mine any other coin out there.
+
+##
+
+### **Q:** Can Duino-Coin get listed on tip.cc?
+**A:** Tip.cc doesn't list centralized coins:
+
+![](https://cdn.discordapp.com/attachments/824322928010723378/839868171530797087/unknown.png)
 
 ##
 
