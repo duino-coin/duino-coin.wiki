@@ -90,7 +90,7 @@ Does that mean more miners = more earnigs? No, just lower efficiency of them.
 
 ### **Q:** Can I get rich by mining DUCO?
 
-**A:** Probably not, for sure not instantly. If you intend on doing that - get some DUCO and hold it (have you seen Bitcoin?! Who knows what will happen to DUCO). If you don't want to wait - spend some time on mining. You can instantly convert DUCO to other coin (minding the various exchange rates) and do what you want with it.
+**A:** Probably not, for sure not instantly. If you intend on making money - get some DUCO and hold it. If you don't want to wait - spend some time on mining. You can instantly convert DUCO to other coin (minding the various exchange rates) and do what you want with it.
 
 ##
 
