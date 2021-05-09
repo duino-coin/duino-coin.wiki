@@ -80,8 +80,8 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 | 3             | 92%                   | 64%                  |
 | 4             | 88%                   | 51%                  |
 | 5             | 84%                   | 40%                  |
-| 4             | 81%                   | 33%                  |
-| 5             | 75%                   | 26%                  |
+| 6             | 81%                   | 33%                  |
+| 7             | 75%                   | 26%                  |
 | n             | 96% of n-1 earnings   | 80% of n-1 earnings  |
 
 Does that mean more miners = more earnigs? No, just lower efficiency of them. 
