@@ -23,14 +23,19 @@
 * [x] Improved Whitepaper
 * [x] Redesign of websites
 * [x] Arduino Due support
-* [x] Partnership with Coin Magi
 * [x] Introduction of XXHASH algorithm
 * [x] Start of showing the project to a bigger audience
 * [x] YouTube videos about Duino-Coin
-* [x] Creation of Duino-Coin Android app
+* [x] Android app
 * [x] Major software rewrites with standarization of code
 * [x] Many improvements in Kolka system
-* [ ] Introduction of mining pools
-* [ ] Duino-Coin USB miner by danieljovar
+* [ ] iOS App
+* [ ] Mining pools
+* [ ] USB miner (by Daniel Jovar)
+* [ ] Getting listed on more exchanges
+* [ ] GPU miner
+* [ ] Partnership with Coin Magi
+* [ ] Further improvements of Kolka
+
 
 More entries coming soon
