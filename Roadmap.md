@@ -29,7 +29,7 @@
 * [x] Android app
 * [x] Major software rewrites with standarization of code
 * [x] Many improvements in Kolka system
-* [ ] iOS App
+* [ ] iOS App 
 * [ ] Mining pools
 * [ ] USB miner (by Daniel Jovar)
 * [ ] Getting listed on more exchanges
