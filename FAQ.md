@@ -7,7 +7,7 @@
 
 **A:** Most Arduinos (Uno, Pro Mini, Nano) use the same Atmega 328p chip so they have the same performance (about 196 H/s - 10 DUCO/day).<br>
 Boards using the Atmega 16u2 (and similar) chips should also have the same hashrate so you should just choose a board that fits your likings.<br>
-The exception to this rule is Arduino DUE, which is ARM based and has it's own difficulty - support for it is still experimental.
+The exception to this rule is Arduino DUE, Zero and MKR, because they're ARM based they have their own difficulty - support for them is still experimental.
 
 ##
 
