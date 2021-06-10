@@ -107,6 +107,8 @@ DUCO mining is profitable but only with low-powered devices. If you have a power
 
 ![](https://cdn.discordapp.com/attachments/824322928010723378/839868171530797087/unknown.png)
 
+### **Q:** Why is PC mining not working?
+**A:** It is **temporarily** disabled to reduce the main server load. It will be enabled again after pools (more than 3 days from June 9th). We thank you for your patience!
 ##
 
 More Q&As will be added soon. You can suggest things to add on our [Discord server](https://discord.gg/kvBkccy).
