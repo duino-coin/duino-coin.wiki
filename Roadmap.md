@@ -33,7 +33,7 @@
 * [ ] Mining pools
 * [ ] USB miner (by Daniel Jovar)
 * [ ] Getting listed on more exchanges
-* [ ] GPU miner
+* [x] GPU miner
 * [ ] Partnership with Coin Magi
 * [ ] Further improvements of Kolka
 * [ ] Refreshing the OS wallet
