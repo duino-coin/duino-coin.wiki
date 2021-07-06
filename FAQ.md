@@ -109,6 +109,16 @@ DUCO mining is profitable but only with low-powered devices. If you have a power
 
 ### **Q:** Why is PC mining not working?
 **A:** It is **temporarily** disabled to reduce the main server load. It will be enabled again after pools (more than 3 days from June 9th). We thank you for your patience!
+
 ##
 
+### **Q:** Can we list ETH, DOGE, or LTC on the exchange?
+**A:** We would love to, but these coins have high fees which requires us to have lots of the coin. We don't have so much money to provide fees and list these coins. Thanks for understanding.
+
+##
+
+### **Q:** Can we list a low fee coin like banano or raven?
+**A:** We can list it if you provide us liquidity. Such as, 1000 BANANO, 500 RAVEN, or some amounts like that. If you would like to donate, you can go to the [donate](https://duinocoin.com/donate) section
+
+##
 More Q&As will be added soon. You can suggest things to add on our [Discord server](https://discord.gg/kvBkccy).
