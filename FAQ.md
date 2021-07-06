@@ -118,7 +118,7 @@ DUCO mining is profitable but only with low-powered devices. If you have a power
 ##
 
 ### **Q:** Can we list a low fee coin like banano or raven?
-**A:** We can list it if you provide us liquidity. Such as, 1000 BANANO, 500 RAVEN, or some amounts like that. If you would like to donate, you can go to the [donate](https://duinocoin.com/donate) section
+**A:** We can list it if you provide us liquidity. Such as, 1000 BANANO, 500 RAVEN, or some amounts like that. If you would like to donate, you can go to the [donate](https://duinocoin.com/donate) section of the main page. Thanks!
 
 ##
 More Q&As will be added soon. You can suggest things to add on our [Discord server](https://discord.gg/kvBkccy).
