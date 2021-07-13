@@ -11,18 +11,3 @@
   The Wiki is still an early work in progress, please check later if something isn't finished yet - or, even better, contribute yourself!
 </p>
 
-
-## Windows
-Release|Download
--|-|
-v2.5.1|[Duino-Coin_2.5.1_windows.exe](https://linkify.me/pOYSd7L)
-
-[](ubuntu16.04)
-
-
-## Linux 
-Release|Download
--|-|
-v2.5.1|[Duino-Coin_2.5.1_linux.zip](https://linkify.me/NAv1B4l)
-
-[](ubuntu16.04)
