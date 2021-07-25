@@ -11,18 +11,10 @@
   The Wiki is still an early work in progress, please check later if something isn't finished yet - or, even better, contribute yourself!
 </p>
 
+## Release 2.5.7
 
-## Windows
-Release|Download
--|-|
-v2.5.1|[Duino-Coin_2.5.1_windows.exe](https://linkify.me/pOYSd7L)
-
-[](ubuntu16.04)
+<a href="https://linkify.me/pOUCh4y"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/pOUCh4y">Duino-Coin for Windows</a>
 
 
-## Linux 
-Release|Download
--|-|
-v2.5.1|[Duino-Coin_2.5.1_linux.zip](https://linkify.me/NAv1B4l)
+<a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip">Duino-Coin Linux</a>
 
-[](ubuntu16.04)
