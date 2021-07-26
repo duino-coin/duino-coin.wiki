@@ -13,7 +13,7 @@
 
 ## Release 2.5.7
 
-<a href="https://linkify.me/uzsy2jc"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/uzsy2jc">Duino-Coin for Windows</a>
+<a href="https://linkify.me/oXPegnI"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/oXPegnI">Duino-Coin for Windows</a>
 
 
 <a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip">Duino-Coin for Linux</a>
