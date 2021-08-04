@@ -11,3 +11,6 @@
   The Wiki is still an early work in progress, please check later if something isn't finished yet - or, even better, contribute yourself!
 </p>
 
+<p align="center">
+ Please don't add anything to this page!
+</p>
