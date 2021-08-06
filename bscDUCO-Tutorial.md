@@ -8,6 +8,7 @@ Go to the web wallet (cli/gui also work)
 
 ### Step 3
 Open the metamask extension and click the area where it says "account 1" It should copy your address to the clipboard.
+![](https://i.imgur.com/Freq9IR.png)
 
 ### Step 4
 Go to the "Send DUCO" section of the web wallet then:
