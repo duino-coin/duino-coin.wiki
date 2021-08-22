@@ -11,9 +11,11 @@ The exception to this rule is Arduino DUE, Zero and MKR, because they're ARM bas
 
 ##
 
-### **Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
+### ~~**Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?~~
 
-**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. That's the whole point of this coin - energy efficient mining. You can learn more about it at the [Kolka system documentation](https://github.com/revoxhere/duino-coin/wiki/Kolka-system) - not ready yet!.
+~~**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. That's the whole point of this coin - energy efficient mining. You can learn more about it at the [Kolka system documentation](https://github.com/revoxhere/duino-coin/wiki/Kolka-system) - not ready yet!.~~
+
+Rewards are being changed to logarythmical and this is currently not the case.
 
 ##
 
