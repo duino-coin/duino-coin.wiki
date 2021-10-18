@@ -1,7 +1,7 @@
 
 ## Latest release 2.7.3
 
-<a href="https://linkify.me/5MeOuNA"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/5MeOuNA">Duino-Coin for Windows</a>
+<a href="https://linkify.me/I6NkhNh"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/I6NkhNh">Duino-Coin for Windows</a>
 
 <a href="https://github.com/revoxhere/duino-coin/releases/download/2.7/Duino-Coin_2.7_macos.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7/Duino-Coin_2.7_macos.zip">Duino-Coin for Mac</a>
 
