@@ -1,11 +1,11 @@
 
 ## Latest release 2.7.3
 
-<a href="https://linkify.me/I6NkhNh"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/I6NkhNh">Duino-Coin for Windows</a>
+<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_windows.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_windows.zip">Duino-Coin for Windows</a>
 
-<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7/Duino-Coin_2.7_macos.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7/Duino-Coin_2.7_macos.zip">Duino-Coin for Mac</a>
+<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_macos.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_macos.zip">Duino-Coin for Mac</a>
 
-<a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.5.7/Duino-Coin_2.5.7_linux.zip">Duino-Coin for Linux</a>
+<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_linux.zip"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/revoxhere/duino-coin/releases/download/2.7.3/Duino-Coin_2.7.3_linux.zip">Duino-Coin for Linux</a>
 
 
 
