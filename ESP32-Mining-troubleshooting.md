@@ -10,6 +10,8 @@ compilation terminated.
 **Solution:**
 You can see some workarounds for this in this [documentation](https://github.com/revoxhere/duino-coin/issues/841).
 
+##
+
 ### Problem: ArduinoJson.h: No such file or directory
 Compilation error:
 ```
