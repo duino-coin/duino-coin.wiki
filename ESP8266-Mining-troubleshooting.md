@@ -7,6 +7,8 @@ ESP8266_Code:28:17: error: 'experimental' has not been declared
 **Solution:**
 Update your ESP8266 Core for Arduino IDE to the latest version ([how-to](https://github.com/esp8266/Arduino#installing-with-boards-manager)).
 
+##
+
 ### Problem: ArduinoJson.h: No such file or directory
 Compilation error:
 ```
