@@ -30,8 +30,8 @@
 * [x] Major software rewrites with standarization of code
 * [x] Many improvements in Kolka system
 * [ ] iOS App 
-* [ ] Mining pools
-* [ ] USB miner (by Daniel Jovar)
+* [x] Mining pools
+* [x] USB miner (by Daniel Jovar)
 * [ ] Getting listed on more exchanges
 * [x] GPU miner
 * [ ] Partnership with Coin Magi
