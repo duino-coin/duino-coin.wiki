@@ -11,11 +11,9 @@ The exception to this rule is Arduino DUE, Zero and MKR, because they're ARM bas
 
 ##
 
-### ~~**Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?~~
+### **Q:** Really? An Arduino board makes more DUCO a day than a threadripper CPU?
 
-~~**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. That's the whole point of this coin - energy efficient mining. You can learn more about it at the [Kolka system documentation](https://github.com/revoxhere/duino-coin/wiki/Kolka-system) - not ready yet!.~~
-
-Rewards are being changed to logarythmical and this is currently not the case.
+**A:** It may sound weird at first, but if you've read the Whitepaper, you should know we use the original "Kolka system" which is a series of many security steps, reward multipliers and other factors which make the earnings only profitable for low-power devices. That's the whole point of this coin - energy efficient mining. You can learn more about it at the [Kolka system documentation](https://github.com/revoxhere/duino-coin/wiki/Kolka-system) - not ready yet!.
 
 ##
 
@@ -60,8 +58,7 @@ The blocks and transactions are publicly available and can be seen at the [explo
 
 ### **Q:** I think the idea is flawed. What is the point?
 
-**A:** If it was flawed we certainly wouldn't be going strong for almost 2 years by now and wouldn't have gathered such a big community, spent weeks on programming, received help from so many people, got listed on exchanges, made partnerships with other coins and showed a middle finger to all the haters who didn't believe in us at the beginning.<br>
-About the "what's the point" question - same as in mining Bitcoin or any other crypto - it's capitalism - you get paid for the work done.
+**A:** Yes it is!!! Really, no one forces you to be here if you think that way. The project is going on for over two years and has gathered quite a large community that enjoys it. Isn't that enough?
 
 ##
 
@@ -73,7 +70,7 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 
 ### **Q:** Can I create a mining farm with ESP boards or Arduinos?
 
-**A:** Yes and no (Yesn't!). Since introduction of Kolka system V4, each miner earns a bit less than the previous one to prevent that. Why? It's the best compromise for having small and big miners on the network. Here's a table for the earnings after being affected by Kolka (may be adjusted a bit in the future):
+**A:** Yes and no. Since introduction of Kolka system V4 in early 2020, each miner earns a bit less than the previous one to prevent that. Why? It's the best compromise for having small and big miners on the network. Here's a small table for the earnings after being affected by Kolka (may be adjusted a bit in the future):
 
 | Worker        | worker earnings (AVR) | worker earnings (PC) |
 | :------------ |:----------------------| :--------------------|
@@ -85,8 +82,6 @@ About the "what's the point" question - same as in mining Bitcoin or any other c
 | 6             | 81%                   | 33%                  |
 | 7             | 75%                   | 26%                  |
 | n             | 96% of n-1 earnings   | 80% of n-1 earnings  |
-
-Does that mean more miners = more earnigs? No, just lower efficiency of them. 
 
 ##
 
@@ -109,9 +104,6 @@ DUCO mining is profitable but only with low-powered devices. If you have a power
 
 ![](https://cdn.discordapp.com/attachments/824322928010723378/839868171530797087/unknown.png)
 
-### **Q:** Why is PC mining not working?
-**A:** It is **temporarily** disabled to reduce the main server load. It will be enabled again after pools (more than 3 days from June 9th). We thank you for your patience!
-
 ##
 
 ### **Q:** Can we list ETH, DOGE, or LTC on the exchange?
@@ -123,4 +115,5 @@ DUCO mining is profitable but only with low-powered devices. If you have a power
 **A:** We can list it if you provide us liquidity. Such as, 1000 BANANO, 500 RAVEN, or some amounts like that. If you would like to donate, you can go to the [donate](https://duinocoin.com/donate) section of the main page. Thanks!
 
 ##
+
 More Q&As will be added soon. You can suggest things to add on our [Discord server](https://discord.gg/kvBkccy).
