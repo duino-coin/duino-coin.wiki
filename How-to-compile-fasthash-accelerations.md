@@ -27,7 +27,7 @@ try using the following commands:
 rustup install stable
 rustup default stable
 
-# if that dont work try tthe following commands:
+# if that dont work try the following commands:
 
 rustup toolchain uninstall stable
 rustup set default-host armv7-unknown-linux-gnueabihf
