@@ -18,3 +18,15 @@ mv target/release/libducohasher.so .
 wget https://server.duinocoin.com/fasthash/PC_Miner.py
 python3 PC_Miner.py
 ```
+
+Notes:
+If you have the error "no default toolchain configured"
+try using the following commands:
+```bash
+rustup toolchain uninstall stable
+rustup set default-host armv7-unknown-linux-gnueabihf
+rustup toolchain install stable --profile minimal
+rustup default stable-armv7-unknown-linux-gnueabihf
+```
+then try again.
+
