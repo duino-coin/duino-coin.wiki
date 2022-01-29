@@ -19,7 +19,8 @@ wget https://server.duinocoin.com/fasthash/PC_Miner.py
 python3 PC_Miner.py
 ```
 
-Notes:
+Note:
+
 If you have the error "no default toolchain configured"
 try using the following commands:
 ```bash
