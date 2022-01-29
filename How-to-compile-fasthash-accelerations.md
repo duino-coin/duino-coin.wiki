@@ -24,6 +24,11 @@ Note:
 If you have the error "no default toolchain configured"
 try using the following commands:
 ```bash
+rustup install stable
+rustup default stable
+
+# if that dont work try tthe following commands:
+
 rustup toolchain uninstall stable
 rustup set default-host armv7-unknown-linux-gnueabihf
 rustup toolchain install stable --profile minimal
