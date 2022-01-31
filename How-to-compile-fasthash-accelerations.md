@@ -1,6 +1,6 @@
 ```bash
 # Update your system and python:
-sudo apt update && sudo apt upgrade -y && sudo apt install python3 python3-pip -y
+sudo apt update && sudo apt upgrade -y && sudo apt install curl python3 python3-pip python3-dev -y
 # Install rustup for compilation:
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs/ | sh
 source $HOME/.cargo/env
@@ -19,20 +19,19 @@ wget https://server.duinocoin.com/fasthash/PC_Miner.py
 python3 PC_Miner.py
 ```
 
-Note:
+If you enocunter the `no default toolchain configured` error, try this and try recompiling:
 
-If you have the error "no default toolchain configured"
-try using the following commands:
 ```bash
 rustup install stable
 rustup default stable
+```
 
-# if that dont work try the following commands:
+If you will still have problems, try reinstalling the rust toolchain and try recompiling:
 
+```bash
 rustup toolchain uninstall stable
 rustup set default-host armv7-unknown-linux-gnueabihf
 rustup toolchain install stable --profile minimal
 rustup default stable-armv7-unknown-linux-gnueabihf
 ```
-then try again.
 
