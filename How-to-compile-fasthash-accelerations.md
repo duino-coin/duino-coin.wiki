@@ -1,7 +1,7 @@
 ```bash
 # Update your system and python:
 sudo apt update && sudo apt upgrade -y && sudo apt install curl python3 python3-pip python3-dev -y
-# Install rustup for compilation:
+# Install rustup for compilation (if asked, use the default settings):
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs/ | sh
 source $HOME/.cargo/env
 # Download duino fasthash:
