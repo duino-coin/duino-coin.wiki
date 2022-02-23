@@ -9,15 +9,15 @@ If you dont already have a wallet like metamask or trust wallet, watch [This Tut
 Go to the [Web Wallet](https://wallet.duinocoin.com/) (CLI/GUI also work)
 
 ### Step 3
-Open the metamask extension and click the area where it says "account 1" It should copy your address to the clipboard.
+Open the metamask extension and click the area where it says "Account 1" It should copy your address to the clipboard.
 
 ![](https://i.imgur.com/Freq9IR.png)
 
 ### Step 4
 Go to the "Send DUCO" section of the web wallet then:
 
-1. Put the DUCO address as `bscDUCO` 
-Note: Capitalization matters.
+1. Put the DUCO address as `bscDUCO`. 
+Note: **Capitalization Matters.**
 
 2. Put the amount you want to wrap in the amount section
 
@@ -28,11 +28,11 @@ Note: Capitalization matters.
 4. Send the transaction, it may take up to 1 minute for you to receive the bscDUCO, refer to the next step to see the bscDUCO in metamask
 
 ### Step 4
-Once you have sent your transaction, you will have to add the token. Open metamask and go to the "assets tab"
+Once you have sent your transaction, you will have to add the token. Open metamask and go to the "Assets Tab"
 
 ![](https://i.imgur.com/TbzVYdB.png)
 
-Then scroll to the "add token button" 
+Then scroll to the "Add TOKEN Button" 
 Click it and add this contact address: 
 ```
 0xcf572ca0ab84d8ce1652b175e930292e2320785b
