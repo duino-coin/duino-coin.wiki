@@ -17,15 +17,6 @@ The exception to this rule is Arduino DUE, Zero and MKR, because they're ARM bas
 
 ##
 
-### **Q:** What is the difference between DUCO-S1 and XXHASH?
-
-**A:** DUCO-S1 is the original Duino-Coin algorithm based on SHA1 cryptographic function, it relies on the CPU to perform the calculations.<br>
-Recently we've introduced multi-algo to the Duino-Coin chain. Since we like doing new things in the world instead of copying others, we've chosen XXHASH as an interesting algorithm to implement as it relies on the speed of RAM. You can read more about it on the [official website](https://cyan4973.github.io/xxHash/).<br>
-Summing up, **DUCO-S1 = CPU Mining**, **XXHASH = RAM + CPU mining**.<br>
-Which one should you chose? It all depends on your equipment.
-
-##
-
 ### **Q:** Why use SHA1?
 
 **A:** It's a non-vectorizable cryptographic function that can be relatively easily implemented on almost every device, which is important for making the mining as accessible as possible.<br>
