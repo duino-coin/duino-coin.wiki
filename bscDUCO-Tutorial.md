@@ -35,7 +35,7 @@ Once you have sent your transaction, you will have to add the token. Open metama
 Then scroll to the "Add TOKEN Button" 
 Click it and add this contact address: 
 ```
-0xcf572ca0ab84d8ce1652b175e930292e2320785b
+0xEc06e9541b430B0C8CCC93BB61d49C854cA4045B
 ```
 Decimals: 18
 
