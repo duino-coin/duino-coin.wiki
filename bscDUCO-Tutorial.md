@@ -27,7 +27,7 @@ Note: **Capitalization Matters.**
 
 4. Send the transaction, it may take up to 1 minute for you to receive the bscDUCO, refer to the next step to see the bscDUCO in metamask
 
-### Step 4
+### Step 5
 Once you have sent your transaction, you will have to add the token. Open metamask and go to the "Assets Tab"
 
 ![](https://i.imgur.com/TbzVYdB.png)
