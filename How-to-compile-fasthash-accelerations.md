@@ -15,7 +15,7 @@ cargo build --release
 # Extract the module:
 mv target/release/libducohasher.so .
 # Confirm it works:
-wget https://server.duinocoin.com/fasthash/PC_Miner.py
+wget https://raw.githubusercontent.com/revoxhere/duino-coin/master/PC_Miner.py
 python3 PC_Miner.py
 ```
 
