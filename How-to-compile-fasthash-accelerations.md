@@ -13,6 +13,7 @@ cd libducohash
 # Compile it:
 cargo build --release
 # Extract the module:
+# If you're on macos the filename will be libducohasher.dylib, rename it to libducohasher.so
 mv target/release/libducohasher.so .
 # Confirm it works:
 wget https://raw.githubusercontent.com/revoxhere/duino-coin/master/PC_Miner.py
