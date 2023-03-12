@@ -49,7 +49,7 @@ The blocks and transactions are publicly available and can be seen at the [explo
 
 ### **Q:** I think the idea is flawed. What is the point?
 
-**A:** Yes it is!!! Really, no one forces you to be here if you think that way. The project is going on for over two years and has gathered quite a large community that enjoys it. Isn't that enough?
+**A:** Yes it is!!! Really, no one forces you to be here if you think that way. The project is going on for over ~~two~~ three years and has gathered quite a large community that enjoys it. Isn't that enough?
 
 ##
 
