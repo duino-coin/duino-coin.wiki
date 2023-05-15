@@ -37,5 +37,3 @@
 * [ ] Partnership with Coin Magi
 * [ ] Further improvements of Kolka
 * [ ] Refreshing the OS wallet
-
-More entries coming soon
